@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --font-display: "Space Grotesk", "Segoe UI", Arial, sans-serif;
+        --font-body: "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+        font-family: var(--font-body);
+    }
+}
+
+@layer utilities {
+    .font-display {
+        font-family: var(--font-display);
+    }
+}
+
+@layer components {
+    .markdown-content h1 {
+        @apply font-display text-2xl font-semibold text-slate-800;
+    }
+    .markdown-content h2 {
+        @apply font-display text-xl font-semibold text-slate-800;
+    }
+    .markdown-content p {
+        @apply text-sm leading-relaxed text-slate-600;
+    }
+    .markdown-content ul {
+        @apply list-disc pl-5 text-sm text-slate-600;
+    }
+    .markdown-content li {
+        @apply mt-1;
+    }
+}
